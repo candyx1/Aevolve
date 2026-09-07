@@ -1,6 +1,6 @@
 # Aevolve
 
-Aevolve evolves structured mathematical problem-generation rules using four roles: optimizer, editor, verifier/gold, and target. This source distribution includes the latest REGENERATE/R6.2 code, earlier V1/R5 adapters, unit tests, Linux launchers, and the locally adapted OpenEvolve engine.
+Aevolve evolves structured mathematical problem-generation rules using four roles: optimizer, editor, verifier/gold, and target. This source distribution focuses on the current REGENERATE/R6.2 workflow: anchored generation, target retesting, sequential optimizer mutations, and static KBU/gradient diagnostics, with unit tests and the locally adapted OpenEvolve engine.
 
 ## What is optimized?
 
@@ -44,14 +44,24 @@ Model names in historical adapters/examples are configurable defaults, not guara
 |---|---|
 | Anchor pool construction from external data | `run_anchor_pool_4gpu.sh` |
 | Live behavioral evaluation | `run_r6_live.sh` |
-| One-patch trace smoke | `run_r61_optimizer_trace.sh` |
 | Anchored generation | `run_r62_anchored.sh` |
+| Pro editor generation | `run_r62_pro_editor.sh` |
+| First Llama optimizer mutation | `run_r62_llama_iteration.sh` |
+| Llama target, four replicas | `run_r62_llama8b_retest.sh` |
+| Configurable target retest | `run_r62_target_retest.sh` |
+| Cached relation reassessment | `run_r62_relation_replay.sh` |
 | Two sequential optimizer mutations | `run_r62_llama_two_rounds.sh` |
 | Cached target format replay | `run_r62_target_offline.sh` |
 | Static KBU/gradient, followed by test | `run_r62_static_utility.sh` |
 | Test-only continuation | `STATIC_STAGE=test bash run_r62_static_utility.sh` |
 
 These are experiment runners with external input prerequisites, not download-and-run demos. Use CLI `--help` for Python arguments. Set model, context, dataset, output and GPU fields to your installation before evaluation.
+
+## Maintained workflow and shared modules
+
+The main optimization entry is `run_r62_llama_two_rounds.sh`; static utility is evaluated by `run_r62_static_utility.sh`. The first-round, anchored-generation and target-retest entries are retained to prepare their inputs. Each entry supports configured input/output locations; historical default artifact paths are placeholders for independently supplied measurements.
+
+Superseded V1 training/search, V3 reliability/replay, V4 utility and R5 NLL diagnostic launchers have been removed. Modules with earlier version names remain where the current workflow or package exports depend on them. In particular, `v1_gradient_worker.py` implements the current static LoRA-gradient worker, `r61_optimizer.py` implements the optimizer protocol, and `regenerate_v3_runtime.py` supplies generation/verification infrastructure. Version prefixes do not identify independent runnable experiments.
 
 ## Tests
 

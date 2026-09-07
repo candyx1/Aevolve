@@ -1,9 +1,9 @@
 # Public source distribution
 
-This export uses a positive source allowlist, not a copy of a remote home directory. It includes root Python modules, run launchers, anchors and v3_gold modules, and the vendored OpenEvolve engine/build metadata.
+This distribution contains the current REGENERATE/R6.2 workflow, its shared runtime dependencies and regression tests, anchors, and the locally adapted OpenEvolve engine. EvalTree source is included in the sibling directory.
 
-Excluded: artifacts, data, model weights, caches, environment directories, .ssh, .git, private live configuration, historical experiment reports and numbered personal shell snippets. Credentials are supplied through environment-variable names; example/test placeholders are not live credentials.
+Retained launchers cover anchor construction, live input preparation, R6.2 anchored/Pro generation, first and sequential optimizer mutations, target/relation replay, and static KBU/gradient evaluation. Superseded V1, V3/V4 and R5 experiment launchers, old standalone training drivers and their retired entry-point tests are removed. Shared earlier-version modules remain to preserve current imports and public package APIs.
 
-Portability changes in this export include removing the private enclosing monorepo import prefix, replacing personal model-path defaults, and skipping a dataset-dependent regression test when its external data is absent. All other framework changes should be reviewed as ordinary source before publication.
+Excluded: experiment outputs, dataset contents, model weights, API responses, caches, environment directories, private configuration and Git history. Credentials are provided through environment variables.
 
-No remote was configured and no GitHub push was performed. The export contains no prior commit history. Secret pattern scanning is a release check, not a guarantee against every possible credential format.
+Portability changes include standalone package imports, removal of personal path defaults, and skipping a regression check when its separately supplied dataset is absent. Linux GPU/model experiments must be run in the intended remote environment.
