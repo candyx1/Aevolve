@@ -1,0 +1,11 @@
+# Gradient worker dependencies. Install in the OpenEvolve/ai4ai environment.
+torch
+transformers
+peft
+fastapi
+uvicorn
+pydantic>=2.11,<3
+math-verify[antlr4_13_2]==0.9.0
+numpy>=1.26
+scikit-learn>=1.4
+httpx>=0.27,<0.29
