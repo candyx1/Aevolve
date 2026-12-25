@@ -287,7 +287,7 @@ def _append(path, records):
 def fit(
     model, tokenizer, rows, reward, output, *, config, reference_model=None, optimizer=None, resume_from=None
 ):
-    """Train locally, returning JSON-ready counters and paths; see docs/grpo.md.
+    """Train locally and return JSON-ready counters and checkpoint paths.
 
     Each row needs question_id and a rendered text prompt. The reward callback
     receives the original row and the decoded continuation, and returns a finite float.
