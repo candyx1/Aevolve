@@ -1,0 +1,30 @@
+name: CPU checks
+on:
+  pull_request:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  cpu:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python-version: ['3.11', '3.12']
+    env:
+      CUDA_VISIBLE_DEVICES: ""
+      HF_HUB_OFFLINE: "1"
+      OMP_NUM_THREADS: "1"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      - run: python -m pip install -e '.[checks]'
+      - run: python -m unittest discover -s tests -v
+      - run: aevolve demo
+      - run: python -m Aevolve.babyai smoke
+      - run: aevolve-study plan --config configs/experiments/example.json
+      - run: python scripts/check_repo.py
+      - run: python -m pip wheel --no-deps --wheel-dir /tmp/aevolve-wheel .
+      - run: python scripts/check_wheel.py /tmp/aevolve-wheel/aevolve-*.whl
