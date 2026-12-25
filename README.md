@@ -4,7 +4,7 @@
 
 A model can fail a problem because it missed a single condition or because it lost track of a long calculation. Aevolve separates those two sources of difficulty. It identifies a decision in the failed attempt, simplifies the work around it, and checks whether the student can learn from the resulting exercise.
 
-[Core implementation](https://github.com/candyx1/Aevolve/tree/refactor/multidomain-curricula/src/Aevolve) · [Results](#results) · [Quick start](#quick-start) · [Build a curriculum](#build-a-curriculum)
+[Core implementation](src/Aevolve) · [Results](#results) · [Quick start](#quick-start) · [Build a curriculum](#build-a-curriculum)
 
 ## One decision, two exercises
 
@@ -51,7 +51,7 @@ The same idea applies to code and navigation. A test case with a value exactly o
 Use Linux and Python 3.11 or later. The CPU demo runs scoring and course selection on a small set of labeled examples without downloading a model.
 
 ```bash
-git clone --branch refactor/multidomain-curricula https://github.com/candyx1/Aevolve.git
+git clone https://github.com/candyx1/Aevolve.git
 cd Aevolve
 python -m venv .venv
 source .venv/bin/activate
@@ -101,9 +101,9 @@ Use `aevolve feedback` to inspect the training trajectories and `aevolve compare
 
 | Module | Role |
 | --- | --- |
-| [Curriculum](https://github.com/candyx1/Aevolve/tree/refactor/multidomain-curricula/src/Aevolve/curriculum) | Paired task generators, calibration, matching, and course selection |
-| [Training](https://github.com/candyx1/Aevolve/tree/refactor/multidomain-curricula/src/Aevolve/training) | GRPO updates, checkpointing, and trajectory logging |
-| [Evaluation](https://github.com/candyx1/Aevolve/tree/refactor/multidomain-curricula/src/Aevolve/evaluation) | Math verification, program execution, and paired comparisons |
-| [BabyAI](https://github.com/candyx1/Aevolve/tree/refactor/multidomain-curricula/src/Aevolve/babyai) | Visual policies, planner supervision, and episode replay |
+| [Curriculum](src/Aevolve/curriculum) | Paired task generators, calibration, matching, and course selection |
+| [Training](src/Aevolve/training) | GRPO updates, checkpointing, and trajectory logging |
+| [Evaluation](src/Aevolve/evaluation) | Math verification, program execution, and paired comparisons |
+| [BabyAI](src/Aevolve/babyai) | Visual policies, planner supervision, and episode replay |
 
 Released under the [Apache License 2.0](LICENSE).
