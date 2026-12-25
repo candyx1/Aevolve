@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "name": "example_fourarm",
+  "run_root": "artifacts/example_fourarm",
+  "storage_root": "runtime/checkpoints/example_fourarm",
+  "arms": ["basecal_medium250", "basecal_hard250", "368cal_medium", "368cal_hard"],
+  "epochs": [1, 2, 3, 4, 8, 10],
+  "initial_epoch": 4,
+  "baseline": {
+    "label": "baseline",
+    "directory": "runtime/checkpoints/example_fourarm/evaluation/baseline",
+    "mode": "published_point"
+  },
+  "benchmark_questions": "artifacts/example_fourarm/benchmarks1100.json",
+  "scratch_root": "runtime/scratch/example_fourarm",
+  "benchmarks": {"math500": 500, "omni600": 600},
+  "generation_policy": "frozen_existing"
+}

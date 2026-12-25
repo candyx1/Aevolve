@@ -1,0 +1,62 @@
+[
+  {
+    "origin": "c-math-algebra2-03-A",
+    "version": "original",
+    "count": 10
+  },
+  {
+    "origin": "c-math-functions-35-A",
+    "version": "original",
+    "count": 10
+  },
+  {
+    "origin": "c-math-probability-01-A",
+    "version": "original",
+    "count": 10
+  },
+  {
+    "origin": "c-math-probability-33-A",
+    "version": "original",
+    "count": 10
+  },
+  {
+    "origin": "c-math-probability-34-A",
+    "version": "original",
+    "count": 10
+  },
+  {
+    "origin": "limo_v2_0108",
+    "version": "original",
+    "count": 7
+  },
+  {
+    "origin": "limo_v2_0151",
+    "version": "original",
+    "count": 6
+  },
+  {
+    "origin": "limo_v2_0206",
+    "version": "original",
+    "count": 7
+  },
+  {
+    "origin": "limo_v2_0209",
+    "version": "original",
+    "count": 7
+  },
+  {
+    "origin": "limo_v2_0414",
+    "version": "original",
+    "count": 6
+  },
+  {
+    "origin": "limo_v2_0682",
+    "version": "original",
+    "count": 7
+  },
+  {
+    "origin": "t-math-backcheck-16-X",
+    "version": "original",
+    "count": 10
+  }
+]

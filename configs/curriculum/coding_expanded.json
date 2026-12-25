@@ -1,0 +1,122 @@
+[
+  {
+    "origin": "c-coding-indexing-01-A",
+    "version": "compact",
+    "count": 5
+  },
+  {
+    "origin": "c-coding-indexing-01-A",
+    "version": "original",
+    "count": 5
+  },
+  {
+    "origin": "c-coding-selection-01-A",
+    "version": "compact",
+    "count": 5
+  },
+  {
+    "origin": "c-coding-selection-01-A",
+    "version": "original",
+    "count": 5
+  },
+  {
+    "origin": "c-coding-selection-25-A",
+    "version": "compact",
+    "count": 5
+  },
+  {
+    "origin": "c-coding-selection-25-A",
+    "version": "original",
+    "count": 5
+  },
+  {
+    "origin": "c-coding-selection-37-A",
+    "version": "compact",
+    "count": 5
+  },
+  {
+    "origin": "c-coding-selection-37-A",
+    "version": "original",
+    "count": 5
+  },
+  {
+    "origin": "c-coding-simulation-33-A",
+    "version": "compact",
+    "count": 5
+  },
+  {
+    "origin": "c-coding-simulation-33-A",
+    "version": "original",
+    "count": 5
+  },
+  {
+    "origin": "t-coding-best-04-X",
+    "version": "compact",
+    "count": 5
+  },
+  {
+    "origin": "t-coding-best-04-X",
+    "version": "original",
+    "count": 5
+  },
+  {
+    "origin": "xcoder:rl_task_00726",
+    "version": "compact",
+    "count": 3
+  },
+  {
+    "origin": "xcoder:rl_task_00726",
+    "version": "original",
+    "count": 3
+  },
+  {
+    "origin": "xcoder:rl_task_06609",
+    "version": "compact",
+    "count": 4
+  },
+  {
+    "origin": "xcoder:rl_task_06609",
+    "version": "original",
+    "count": 3
+  },
+  {
+    "origin": "xcoder:success_00035850",
+    "version": "compact",
+    "count": 3
+  },
+  {
+    "origin": "xcoder:success_00035850",
+    "version": "original",
+    "count": 3
+  },
+  {
+    "origin": "xcoder:success_00044196",
+    "version": "compact",
+    "count": 4
+  },
+  {
+    "origin": "xcoder:success_00044196",
+    "version": "original",
+    "count": 3
+  },
+  {
+    "origin": "xcoder:success_00046273",
+    "version": "compact",
+    "count": 3
+  },
+  {
+    "origin": "xcoder:success_00046273",
+    "version": "original",
+    "count": 4
+  },
+  {
+    "origin": "xcoder:success_00064843",
+    "version": "compact",
+    "count": 3
+  },
+  {
+    "origin": "xcoder:success_00064843",
+    "version": "original",
+    "count": 4
+  }
+]

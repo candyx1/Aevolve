@@ -1,0 +1,74 @@
+{
+  "environment": {
+    "AVAILABLE_GPUS": "0,1,2,3",
+    "TARGET_GPUS": "0,1,2,3",
+    "EDITOR_GPUS": "0,1,2,3",
+    "TRAIN_GPUS": "0,1,2,3",
+    "TRAIN_GPU": "0",
+    "TARGET_TP": "1",
+    "EDITOR_TP": "2"
+  },
+  "tokenizer_path": "/path/to/all1938-e5",
+  "initial_model": "/path/to/all1938-e5",
+  "vllm_env": "vllm-cu128",
+  "judge": {
+    "model": {
+      "model": "frozen-local-answer-judge",
+      "checkpoint_path": "/path/to/local-judge-checkpoint",
+      "managed": true,
+      "tp": 2,
+      "concurrency": 64,
+      "vllm_env": "vllm-cu128",
+      "max_model_len": 32768
+    },
+    "prompt": "Independently determine whether candidate_answer is mathematically equivalent to verified_reference for the problem. Return JSON with boolean equivalent and nonempty string evidence. This is answer equivalence, not proof certification.",
+    "schema": {
+      "type": "object",
+      "properties": {
+        "equivalent": {
+          "type": "boolean"
+        },
+        "evidence": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "equivalent",
+        "evidence"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "roles": {
+    "labeler": {
+      "model": "labeler",
+      "checkpoint_path": "/path/to/labeler",
+      "managed": true,
+      "tp": 2,
+      "concurrency": 64,
+      "vllm_env": "vllm-cu128",
+      "max_model_len": 32768
+    },
+    "teacher": {
+      "model": "teacher",
+      "checkpoint_path": "/path/to/teacher",
+      "managed": true,
+      "tp": 2,
+      "concurrency": 64,
+      "vllm_env": "vllm-cu128",
+      "max_model_len": 32768
+    },
+    "embedding": {
+      "model": "embedding",
+      "checkpoint_path": "/path/to/embedding",
+      "managed": true,
+      "tp": 1,
+      "concurrency": 16,
+      "vllm_env": "vllm-cu128",
+      "max_model_len": 8192,
+      "batch_size": 64,
+      "runner": "pooling"
+    }
+  }
+}

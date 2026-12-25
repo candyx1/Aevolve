@@ -1,0 +1,75 @@
+{
+  "version": 1,
+  "protocol": "WEAKNESS_AUTHOR_TRAIN_FEEDBACK_V1",
+  "name": "weakness_common",
+  "run_root": "runtime/weakness_loop",
+  "inputs": {
+    "questions": "data/weakness/benchmarks3000.json",
+    "tree": "data/weakness/tree.json",
+    "labels": "data/weakness/evaluation_labels.jsonl",
+    "training_pool": "data/weakness/all1938.json",
+    "pool_labels": null,
+    "demos": "data/weakness/reviewed_demos.json"
+  },
+  "models": {
+    "BASE": "models/base",
+    "E5": "models/all1938_e5"
+  },
+  "author": {
+    "mode": "codex",
+    "executable": "codex",
+    "batch_size": 16,
+    "concurrency": 4,
+    "timeout_seconds": 900,
+    "format_attempts": 3
+  },
+  "generation": {
+    "target": 800,
+    "batch_size": 256,
+    "max_rounds": 8,
+    "max_skills": 7,
+    "min_skill_questions": 20,
+    "max_skill_accuracy": 0.3,
+    "skills": [],
+    "policy": "embedding_only",
+    "seed": 20261031
+  },
+  "training": {
+    "template": "data/weakness/reviewed_fullsft_template.json",
+    "epochs": 15,
+    "checkpoint_epochs": [
+      5,
+      8,
+      10,
+      12,
+      15
+    ],
+    "learning_rate": 1e-06
+  },
+  "evaluation": {
+    "counts": {
+      "math500": 1500,
+      "omni600": 1500
+    },
+    "seed_indices": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23
+    ],
+    "reuse": {}
+  },
+  "prompts": "configs/prompts/common_rewrite.json"
+}

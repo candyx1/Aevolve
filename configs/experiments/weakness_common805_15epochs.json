@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "protocol": "WEAKNESS_FROZEN_COMMON_V1",
+  "name": "common805_cosine15",
+  "run_root": "runtime/studies/common805_cosine15",
+  "storage_root": "runtime/checkpoints/common805_cosine15",
+  "inputs": {
+    "verified": "data/weakness/common_verified805.json",
+    "questions": "data/weakness/benchmarks3000.json",
+    "tree": "data/weakness/tree.json",
+    "labels": "data/weakness/evaluation_labels.jsonl"
+  },
+  "sample_count": 805,
+  "training": {
+    "epochs": 15,
+    "checkpoint_epochs": [5, 8, 10, 12, 15],
+    "learning_rate": 0.000001,
+    "seed": 20261031,
+    "scheduler": "cosine"
+  },
+  "evaluation": {
+    "counts": {"math500": 1500, "omni600": 1500},
+    "seed_indices": [8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23],
+    "weights": {"math500": 500, "omni600": 600},
+    "primary_epoch": 15
+  },
+  "generation_policy": "frozen_verified_common"
+}

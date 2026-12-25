@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "name": "common368_e1_fourarm",
+  "run_root": "artifacts/common368_fourarm_state_difficulty_20261027_v1",
+  "storage_root": "runtime/checkpoints/common368_fourarm_state_difficulty_20261027_v1",
+  "arms": [
+    "basecal_medium250",
+    "basecal_hard250",
+    "368cal_medium",
+    "368cal_hard"
+  ],
+  "epochs": [
+    1,
+    2,
+    3,
+    4,
+    8,
+    10
+  ],
+  "initial_epoch": 1,
+  "baseline": {
+    "label": "COMMON368_E1",
+    "directory": "artifacts/common368_e1_fixed_hard231_20261026_v1/evaluation/COMMON368_E1",
+    "mode": "historical_common368_e1"
+  },
+  "benchmark_questions": "artifacts/common368_fourarm_state_difficulty_20261027_v1/benchmarks1100.json",
+  "scratch_root": "runtime/scratch/common368_e1_fourarm",
+  "benchmarks": {
+    "math500": 500,
+    "omni600": 600
+  },
+  "generation_policy": "frozen_existing"
+}

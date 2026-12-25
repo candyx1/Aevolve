@@ -1,0 +1,62 @@
+[
+  {
+    "origin": "c-coding-indexing-01-A",
+    "version": "original",
+    "count": 10
+  },
+  {
+    "origin": "c-coding-selection-01-A",
+    "version": "original",
+    "count": 10
+  },
+  {
+    "origin": "c-coding-selection-25-A",
+    "version": "original",
+    "count": 10
+  },
+  {
+    "origin": "c-coding-selection-37-A",
+    "version": "original",
+    "count": 10
+  },
+  {
+    "origin": "c-coding-simulation-33-A",
+    "version": "original",
+    "count": 10
+  },
+  {
+    "origin": "t-coding-best-04-X",
+    "version": "original",
+    "count": 10
+  },
+  {
+    "origin": "xcoder:rl_task_00726",
+    "version": "original",
+    "count": 6
+  },
+  {
+    "origin": "xcoder:rl_task_06609",
+    "version": "original",
+    "count": 7
+  },
+  {
+    "origin": "xcoder:success_00035850",
+    "version": "original",
+    "count": 6
+  },
+  {
+    "origin": "xcoder:success_00044196",
+    "version": "original",
+    "count": 7
+  },
+  {
+    "origin": "xcoder:success_00046273",
+    "version": "original",
+    "count": 7
+  },
+  {
+    "origin": "xcoder:success_00064843",
+    "version": "original",
+    "count": 7
+  }
+]

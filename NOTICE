@@ -1,0 +1,10 @@
+Aevolve
+
+This distribution uses optional third-party packages listed in pyproject.toml.
+Each dependency retains its own license. The separately installable historical
+framework in legacy/ includes its own notices and the OpenEvolve license.
+Neither legacy/ nor experimental checkpoints are part of the Aevolve wheel.
+
+The mathematical and programming templates include original adaptations of
+mechanisms from LIMO and X-Coder. Their source identifiers are retained for
+attribution. Original datasets, model weights and model outputs are excluded.
